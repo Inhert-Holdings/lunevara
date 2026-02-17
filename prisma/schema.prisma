@@ -1,0 +1,196 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  name      String?
+  role      String   @default("admin")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("users")
+}
+
+model Product {
+  id           String   @id @default(cuid())
+  title        String
+  slug         String   @unique
+  description  String
+  price        Decimal
+  filePath     String?  @map("file_path")
+  previewImage String?  @map("preview_image")
+  status       String   @default("draft")
+  featured     Boolean  @default(false)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  orders Order[]
+
+  @@map("products")
+}
+
+model Order {
+  id              String   @id @default(cuid())
+  customerEmail   String   @map("customer_email")
+  customerName    String?  @map("customer_name")
+  productId       String   @map("product_id")
+  amount          Decimal
+  currency        String   @default("usd")
+  stripePaymentId String?  @unique @map("stripe_payment_id")
+  status          String   @default("pending")
+  createdAt       DateTime @default(now()) @map("created_at")
+
+  product   Product    @relation(fields: [productId], references: [id])
+  downloads Download[]
+
+  @@map("orders")
+}
+
+model Download {
+  id            String    @id @default(cuid())
+  orderId       String    @map("order_id")
+  token         String    @unique
+  expiresAt     DateTime  @map("expires_at")
+  downloadedAt  DateTime? @map("downloaded_at")
+  downloadCount Int       @default(0) @map("download_count")
+
+  order Order @relation(fields: [orderId], references: [id])
+
+  @@map("downloads")
+}
+
+model BlogPost {
+  id              String    @id @default(cuid())
+  title           String
+  slug            String    @unique
+  content         String
+  excerpt         String?
+  metaTitle       String?   @map("meta_title")
+  metaDescription String?   @map("meta_description")
+  keywords        String?
+  coverImage      String?   @map("cover_image")
+  status          String    @default("draft")
+  publishedAt     DateTime? @map("published_at")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+
+  @@map("blog_posts")
+}
+
+model Subscriber {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String?
+  status       String   @default("active")
+  subscribedAt DateTime @default(now()) @map("subscribed_at")
+
+  @@map("subscribers")
+}
+
+model EmailTemplate {
+  id        String   @id @default(cuid())
+  name      String
+  subject   String
+  body      String
+  type      String   @default("campaign")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  campaigns EmailCampaign[]
+
+  @@map("email_templates")
+}
+
+model EmailCampaign {
+  id          String    @id @default(cuid())
+  templateId  String    @map("template_id")
+  name        String
+  status      String    @default("draft")
+  scheduledAt DateTime? @map("scheduled_at")
+  sentAt      DateTime? @map("sent_at")
+  sentCount   Int       @default(0) @map("sent_count")
+  createdAt   DateTime  @default(now()) @map("created_at")
+
+  template EmailTemplate @relation(fields: [templateId], references: [id])
+
+  @@map("email_campaigns")
+}
+
+model SocialPost {
+  id          String    @id @default(cuid())
+  platform    String
+  content     String
+  imageUrl    String?   @map("image_url")
+  scheduledAt DateTime? @map("scheduled_at")
+  postedAt    DateTime? @map("posted_at")
+  status      String    @default("draft")
+  externalId  String?   @map("external_id")
+  createdAt   DateTime  @default(now()) @map("created_at")
+
+  @@map("social_posts")
+}
+
+model SocialAccount {
+  id          String   @id @default(cuid())
+  platform    String   @unique
+  username    String?
+  accessToken String?  @map("access_token")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@map("social_accounts")
+}
+
+model PageView {
+  id          String   @id @default(cuid())
+  page        String
+  referrer    String?
+  userAgent   String?  @map("user_agent")
+  ipHash      String?  @map("ip_hash")
+  utmSource   String?  @map("utm_source")
+  utmMedium   String?  @map("utm_medium")
+  utmCampaign String?  @map("utm_campaign")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  @@map("page_views")
+}
+
+model AnalyticsEvent {
+  id        String   @id @default(cuid())
+  type      String
+  data      String?
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("analytics_events")
+}
+
+model Feedback {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  type      String   @default("general")
+  message   String   @db.Text
+  page      String?
+  status    String   @default("new")
+  reply     String?  @db.Text
+  repliedAt DateTime? @map("replied_at")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("feedback")
+}
+
+model Setting {
+  id    String @id @default(cuid())
+  key   String @unique
+  value String
+
+  @@map("settings")
+}
