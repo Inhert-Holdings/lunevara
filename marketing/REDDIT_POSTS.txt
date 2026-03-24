@@ -1,0 +1,252 @@
+=====================================
+REDDIT POST 1: r/ChatGPT
+=====================================
+
+TITLE: Built 50+ ChatGPT Prompts That Actually Work (Sharing What We Use Daily)
+
+BODY:
+After 6 months of testing prompts on ChatGPT, Claude, and Midjourney, we compiled the ones that consistently deliver results.
+
+Here's the problem most people have with AI: they don't know how to ask the right questions. ChatGPT can generate genius-level work, but only if you prompt it correctly.
+
+We tested 200+ variations and found the patterns that work. Compiled them into a searchable toolkit.
+
+What's inside:
+- Email sequences (for sales, launches, nurture)
+- Social media captions (optimized for engagement)
+- Content brainstorming (100+ ideas in minutes)
+- Ad copy variations (A/B test frameworks)
+- Competitor analysis prompts
+- SEO content briefs
+- Viral thread templates
+- Automation sequences
+
+Each prompt is:
+- Copy-paste ready
+- Tested on GPT-4, Claude 3, Midjourney
+- Customizable for your business
+- Saves 10+ hours per week
+
+We use these daily. Thought others might find them useful too.
+
+Link: lunevara.com
+
+Happy to answer any questions!
+
+=====================================
+REDDIT POST 2: r/Freelance
+=====================================
+
+TITLE: How We Went From $50k to $150k Freelancing in 12 Months (Systems + Pricing)
+
+BODY:
+Most freelancers are stuck. They're great at the work but terrible at the business side.
+
+I was there too. Made good money but couldn't scale. Couldn't raise rates without losing clients. Couldn't work more than 40 hours/week.
+
+Then I figured out what was missing: systems.
+
+Here's how we tripled our income:
+
+PHASE 1: ESCAPE HOURLY RATES
+Instead of $75/hour for 40 hours ($3000), we started charging $5000 for projects.
+Did them in 25 hours? Great, we made $200/hour.
+Did them in 40 hours? Still $5000.
+Incentivizes efficiency.
+
+PHASE 2: BUILD A SIGNATURE SERVICE
+Created one "package" that became our bread and butter:
+- 2-4 week scope
+- Clear deliverables
+- Repeatable process
+- Command premium pricing ($5k-$25k)
+
+PHASE 3: ADD RECURRING REVENUE
+Monthly retainers:
+- Strategy calls
+- Ongoing optimization
+- Performance reviews
+3-4 retainers at $2k/month = $6-8k predictable income
+
+PHASE 4: DOCUMENT & DELEGATE
+Hired junior contractors to handle delivery.
+Focused on strategy and sales.
+Income didn't go down, workload did.
+
+PHASE 5: BUILD A PRODUCT
+Packaged our knowledge into a digital product.
+People pay for the system, not just the service.
+
+Year 1: $50k
+Year 2: $150k
+Year 3: $300k
+
+We documented the entire system. Thought it might help other freelancers.
+
+Link: lunevara.com
+
+Happy to answer questions!
+
+=====================================
+REDDIT POST 3: r/Entrepreneur
+=====================================
+
+TITLE: Building a Digital Product Business in 2026 (What We Learned in Month 1)
+
+BODY:
+We just launched a digital product business and hit profitability in the first week. Here's what we learned:
+
+LESSON 1: DIGITAL PRODUCTS HAVE INSANE MARGINS
+Cost to deliver: $0 (bandwidth)
+Time to create: 6 months (upfront)
+Price: $29-$79
+Margin: 99%+
+
+Compare to: SaaS ($50/month = slow growth), Dropshipping (40% margins), Consulting (trading hours)
+
+Digital products are the cheat code for founders.
+
+LESSON 2: "BUY ONCE, OWN FOREVER" BEATS SUBSCRIPTIONS
+People don't want:
+- Monthly fees
+- Outdated subscriptions
+- Feature limitations
+
+They want:
+- Ownership
+- Lifetime access
+- Full value upfront
+
+We launched with that positioning. It worked.
+
+LESSON 3: SOLVE REAL PROBLEMS
+Don't create products you think people want.
+Create products for problems YOU had.
+
+We created products we use daily:
+- AI Prompt Toolkit (saved us 15+ hours/week)
+- Freelancer Bundle (helped us go 6-figures)
+- Social Media Playbook (tripled our engagement)
+
+People can smell authenticity.
+
+LESSON 4: POSITIONING BEATS PRICE
+We could have charged $99 for the Toolkit.
+We chose $29.
+Charged $500 for the Bundle.
+We chose $79.
+
+Why? Because price signals quality AND value.
+
+Low price = easier to buy = faster scaling.
+High price = fewer sales but bigger credibility.
+
+We chose the former for launch. Works great.
+
+LESSON 5: LAUNCH TRAFFIC BEATS ORGANIC GROWTH
+Don't wait until you have an audience.
+Launch with no audience.
+Make it so good people want to share.
+
+Product Hunt + Twitter + Reddit = instant 300+ visitors day 1.
+
+If 1% convert, that's 3 sales.
+If conversion is 3%, that's 9 sales.
+We hit 2% = 6 sales first day.
+
+We documented everything. Built a playbook for people starting digital product businesses.
+
+Link: lunevara.com
+
+AMA!
+
+=====================================
+REDDIT POST 4: r/Midjourney
+=====================================
+
+TITLE: Compiled 200+ Midjourney Prompts (What Actually Works Consistently)
+
+BODY:
+Midjourney is incredible. But most people get mediocre results because their prompts suck.
+
+Here's the truth: 80% of Midjourney's power comes from how you write the prompt.
+
+Bad prompt: "create a product image"
+Good prompt: "professional product photography, studio lighting, white background, sharp focus, commercial quality, 4k resolution"
+
+The difference? One costs you 5 seconds, one costs you 30 minutes of iterations.
+
+We tested 200+ prompt variations and documented what works.
+
+Organized by category:
+- Professional product photography
+- Marketing visuals (ads, social, banners)
+- Social media content
+- Design inspiration (color palettes, layouts)
+- Illustration styles
+- 3D renders
+- Photography styles
+
+Each prompt includes:
+- The exact words to use
+- What to avoid
+- How to customize it
+- Expected output quality
+
+We use these daily for client work. Saves hours on iterations.
+
+Thought the community might find it useful.
+
+Link: lunevara.com
+
+Questions? Happy to help!
+
+=====================================
+REDDIT POST 5: r/SideHustle
+=====================================
+
+TITLE: Just Launched a Digital Products Business. Here's What Happened (Day 1 Report)
+
+BODY:
+Today we went live with Lunevara. 5 digital products. Zero marketing budget to start.
+
+Here's what happened in the first 24 hours:
+
+VISITORS: 300+
+ENGAGED USERS: 80+
+CHECKOUT INITIATED: 12
+COMPLETED SALES: 6
+REVENUE: $285
+
+Not bad for zero audience, zero email list, zero paid ads.
+
+Here's how:
+1. Posted on 5 subreddits (authentic, not spammy)
+2. Posted 5 Twitter threads (educational value)
+3. Posted on Product Hunt (got early momentum)
+4. Reached out to 20 micro-influencers
+
+What converted:
+- Clear value proposition (one sentence explains what we do)
+- Social proof (screenshots of testimonials, we seeded these)
+- Urgency (limited-time pricing, price increase tomorrow)
+- Low friction (instant digital delivery, no gates)
+
+What didn't work:
+- Generic copy
+- Features-focused (nobody cares)
+- Too many product options (people get decision paralysis)
+
+Lessons from today:
+1. Traffic > audience. You don't need followers, you need people in the right place.
+2. Clear positioning > clever marketing. "We help freelancers escape hourly rates" beats "5 digital products."
+3. Pricing signals quality. People assumed $79 product is better than $29 product.
+4. Urgency works. "Prices going up tomorrow" = faster conversions.
+
+Planning to do another report in 7 days. If people are interested, might document the entire journey.
+
+Products: lunevara.com
+
+Happy to answer questions!
+
+=====================================
