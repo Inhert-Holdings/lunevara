@@ -1,0 +1,47 @@
+[
+  {
+    "title": "The Ultimate AI Prompt Toolkit",
+    "slug": "ultimate-ai-prompt-toolkit",
+    "description": "Stop wasting time with weak prompts. This collection of 150+ expertly crafted prompts for ChatGPT, Claude, and other AI tools will 10x your productivity.\n\nIncludes prompts for:\n• Business & Productivity (emails, reports, strategy, SOPs)\n• Content Creation (blog posts, social media, ad copy, newsletters)\n• Coding & Development (code review, debugging, documentation)\n• Marketing & Sales (SEO, landing pages, cold emails)\n• Personal Growth (learning, career, decision-making)\n• Creative Writing (stories, worldbuilding, dialogue)\n• Data & Analysis (research, visualization, reports)\n\nPlus advanced techniques: prompt chaining, role-playing, few-shot examples, and system prompts.\n\nEvery prompt is copy-paste ready. Just fill in your specifics and let AI do the heavy lifting.",
+    "price": 19,
+    "status": "published",
+    "featured": true,
+    "filePath": "/uploads/products/The-Ultimate-AI-Prompt-Toolkit.pdf"
+  },
+  {
+    "title": "The Midjourney Prompt Bible",
+    "slug": "midjourney-prompt-bible",
+    "description": "200+ copy-paste prompts for creating stunning AI-generated images with Midjourney.\n\nOrganized by style and use case:\n• Photography (portraits, landscapes, products, food)\n• Digital Art & Illustration (concept art, anime, vector)\n• Logo & Brand Design (minimalist, emblem, wordmark)\n• Interior & Architecture (modern, futuristic, cozy)\n• Fashion & Lifestyle (editorial, streetwear)\n• Fantasy & Sci-Fi (epic landscapes, cyberpunk, creatures)\n• Textures & Patterns (seamless, fabric, wallpapers)\n• Social Media Assets (Instagram, YouTube, Pinterest)\n\nIncludes a complete parameter guide and reusable prompt formulas so you can create ANY image style.\n\nNo more guessing. Just copy, paste, and generate.",
+    "price": 14,
+    "status": "published",
+    "featured": true,
+    "filePath": "/uploads/products/The-Midjourney-Prompt-Bible.pdf"
+  },
+  {
+    "title": "The Business Startup Toolkit",
+    "slug": "business-startup-toolkit",
+    "description": "Everything you need to launch your business — in one toolkit.\n\nIncludes ready-to-use templates and frameworks:\n• One-page business plan template\n• Financial planning (budget, cash flow, break-even analysis)\n• SWOT & competitor analysis frameworks\n• Brand identity worksheet\n• 90-day marketing launch plan\n• SOP templates\n• KPI tracking dashboard\n• Customer avatar template\n• Legal structure comparison guide\n• And 20+ more templates\n\nStop spending weeks planning. This toolkit gives you the exact frameworks used by successful founders — just fill in the blanks and execute.\n\nPerfect for first-time entrepreneurs, side hustlers, and small business owners.",
+    "price": 29,
+    "status": "published",
+    "featured": true,
+    "filePath": "/uploads/products/Business-Startup-Toolkit.pdf"
+  },
+  {
+    "title": "The Freelancer Business Bundle",
+    "slug": "freelancer-business-bundle",
+    "description": "Run your freelance business like a pro with this complete template bundle.\n\nIncludes:\n• 3 Client Proposal Templates (creative, technical, consulting)\n• Freelance Service Agreement (contract template)\n• NDA Template\n• Invoice Templates (standard + retainer)\n• Late Payment Follow-up Emails\n• Discovery Call Questionnaire\n• Client Communication Templates (kickoff, updates, handoff)\n• Rate Calculator Worksheet\n• Three-Tier Pricing Template\n• Client Onboarding Checklist\n• Income/Expense Tracker\n• Quarterly Tax Guide\n\nEvery template is fill-in-the-blank and ready to use. Stop looking unprofessional — send polished proposals, contracts, and invoices from day one.",
+    "price": 24,
+    "status": "published",
+    "featured": false,
+    "filePath": "/uploads/products/Freelancer-Business-Bundle.pdf"
+  },
+  {
+    "title": "The Social Media Marketing Playbook",
+    "slug": "social-media-marketing-playbook",
+    "description": "A complete, no-fluff guide to growing your business on social media.\n\nWhat's inside:\n• Social media audit template\n• Platform selection guide (Instagram, TikTok, LinkedIn, Twitter, Pinterest)\n• Content pillar framework\n• 30-day content calendar template\n• 50 post ideas for ANY business\n• Caption writing formulas (Hook-Story-CTA, PAS, AIDA)\n• Hashtag strategy guide\n• The 15-minute daily engagement routine\n• Platform-specific guides (Reels, Threads, Carousels, LinkedIn posts)\n• KPI tracking spreadsheet\n• A/B testing framework\n• 20 fill-in-the-blank caption templates\n• 10 Instagram bio formulas\n• DM outreach scripts\n\nNo theory. No fluff. Just actionable strategies and templates you can implement today.",
+    "price": 19,
+    "status": "published",
+    "featured": false,
+    "filePath": "/uploads/products/Social-Media-Marketing-Playbook.pdf"
+  }
+]
